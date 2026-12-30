@@ -16,14 +16,14 @@ use function Laravel\Prompts\select;
 #[AsCommand(name: 'larastart:install')]
 class InstallCommand extends Command implements PromptsForMissingInput
 {
-    use InstallsStislaAdmin;
+    use InstallsStislaAdmin, InstallsAdminLte;
     /**
      * The name and signature of the console command.
      *
      * @var string
      */
     protected $signature = 'larastart:install 
-        {stack : The stack to install (stisla)}
+        {stack : The stack to install (stisla, adminlte)}
         {--pest : Indicate that Pest should be installed}
         {--composer=global : Absolute path to the Composer binary which should be used to install packages}
     ';
@@ -47,7 +47,12 @@ class InstallCommand extends Command implements PromptsForMissingInput
             return 0;
         }
 
-        $this->components->error('Invalid stack. Supported stacks are [stisla].');
+        if ($this->argument('stack') === 'adminlte') {
+            $this->installAdminLte();
+            return 0;
+        }
+
+        $this->components->error('Invalid stack. Supported stacks are [stisla, adminlte].');
         return 1;
     }
 
@@ -181,6 +186,7 @@ class InstallCommand extends Command implements PromptsForMissingInput
                 label: 'Which admin template would you like to install?',
                 options: [
                     'stisla' => 'Stisla',
+                    'adminlte' => 'AdminLTE',
                 ],
                 scroll: 6,
             ),

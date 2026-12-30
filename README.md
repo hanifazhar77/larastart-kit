@@ -9,7 +9,7 @@ Larastart-Kit is a starter kit for Laravel that provides an admin template like 
 
 ## Admin Templates
 - [Stisla](https://github.com/stisla/stisla)
-- [AdminLTE](https://github.com/ColorlibHQ/AdminLTE) (coming soon)
+- [AdminLTE](https://github.com/ColorlibHQ/AdminLTE)
 
 ## Installation
 To install Larastart-Kit in your Laravel project, run the following command in the terminal:
@@ -22,6 +22,12 @@ After the installation is complete, use the following command to select and inst
 
 ```sh
 php artisan larastart:install
+```
+
+Or specify the stack directly (`stisla` or `adminlte`):
+
+```sh
+php artisan larastart:install adminlte
 ```
 
 Follow the on-screen instructions to complete the installation process.
