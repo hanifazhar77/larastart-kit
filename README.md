@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-%5E8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.2+">
-  <img src="https://img.shields.io/badge/Laravel-%5E11.0-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 11">
+  <img src="https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 11 | 12 | 13">
   <img src="https://img.shields.io/badge/Templates-4%20Included-4F46E5?style=for-the-badge" alt="4 Templates">
   <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License">
 </p>
