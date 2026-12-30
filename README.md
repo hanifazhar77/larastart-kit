@@ -5,13 +5,13 @@
 <h1 align="center">Larastart-Kit</h1>
 
 <p align="center">
-  A Laravel starter kit package that scaffolds ready-to-use admin dashboard templates (<strong>Stisla</strong>, <strong>AdminLTE</strong>, and <strong>ArchitectUI</strong>) with built-in authentication, Blade layouts, and local static assets.
+  A Laravel starter kit package that scaffolds ready-to-use admin dashboard templates (<strong>Stisla</strong>, <strong>AdminLTE</strong>, <strong>ArchitectUI</strong>, and <strong>TablerUI</strong>) with built-in authentication, Blade layouts, and local static assets.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-%5E8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.2+">
   <img src="https://img.shields.io/badge/Laravel-%5E11.0-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 11">
-  <img src="https://img.shields.io/badge/Templates-3%20Included-4F46E5?style=for-the-badge" alt="3 Templates">
+  <img src="https://img.shields.io/badge/Templates-4%20Included-4F46E5?style=for-the-badge" alt="4 Templates">
   <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License">
 </p>
 
@@ -19,7 +19,7 @@
 
 ## Features
 
-- **Multi-Template Support** — Choose between **Stisla**, **AdminLTE v3.2**, or **ArchitectUI** in a single Artisan command.
+- **Multi-Template Support** — Choose between **Stisla**, **AdminLTE v3.2**, **ArchitectUI**, or **TablerUI** in a single Artisan command.
 - **Ready-to-Use Authentication** — Includes Login & Register views, FormRequests, Controllers, and auth routes out of the box.
 - **Blade Layout & Components** — Pre-configured `<x-app-layout>` and `<x-auth-layout>` components with modular `header`, `sidebar`, and `footer` partials.
 - **Self-Contained Assets** — All CSS, JS, fonts, and vendor libraries are bundled locally under `public/` so your app works immediately without extra build steps.
@@ -59,6 +59,15 @@ Modern, responsive Bootstrap 5 admin template featuring clean cards, gradient ac
 php artisan larastart:install architectui
 ```
 
+### 4. TablerUI
+Modern, open-source Bootstrap 5 admin template with crisp typography, dark sidebar, and Tabler Icons.
+
+![TablerUI Preview](docs/images/tabler-preview.png)
+
+```sh
+php artisan larastart:install tabler
+```
+
 ---
 
 ## Installation
@@ -75,7 +84,7 @@ Run the interactive installer to pick your preferred admin template:
 php artisan larastart:install
 ```
 
-Or pass the stack name directly (`stisla`, `adminlte`, or `architectui`):
+Or pass the stack name directly (`stisla`, `adminlte`, `architectui`, or `tabler`):
 
 ```sh
 php artisan larastart:install adminlte
@@ -99,6 +108,7 @@ For detailed UI component usage and customization, refer to the official documen
 - [Stisla Documentation](https://github.com/stisla/stisla)
 - [AdminLTE Documentation](https://github.com/ColorlibHQ/AdminLTE)
 - [ArchitectUI Documentation](https://github.com/DashboardPack/architectui-html-theme-free)
+- [Tabler Documentation](https://github.com/tabler/tabler)
 
 ## Contribution
 

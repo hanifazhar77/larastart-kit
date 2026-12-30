@@ -16,14 +16,14 @@ use function Laravel\Prompts\select;
 #[AsCommand(name: 'larastart:install')]
 class InstallCommand extends Command implements PromptsForMissingInput
 {
-    use InstallsStislaAdmin, InstallsAdminLte, InstallsArchitectUi;
+    use InstallsStislaAdmin, InstallsAdminLte, InstallsArchitectUi, InstallsTabler;
     /**
      * The name and signature of the console command.
      *
      * @var string
      */
     protected $signature = 'larastart:install 
-        {stack : The stack to install (stisla, adminlte, architectui)}
+        {stack : The stack to install (stisla, adminlte, architectui, tabler)}
         {--pest : Indicate that Pest should be installed}
         {--composer=global : Absolute path to the Composer binary which should be used to install packages}
     ';
@@ -57,7 +57,12 @@ class InstallCommand extends Command implements PromptsForMissingInput
             return 0;
         }
 
-        $this->components->error('Invalid stack. Supported stacks are [stisla, adminlte, architectui].');
+        if ($this->argument('stack') === 'tabler') {
+            $this->installTabler();
+            return 0;
+        }
+
+        $this->components->error('Invalid stack. Supported stacks are [stisla, adminlte, architectui, tabler].');
         return 1;
     }
 
@@ -193,6 +198,7 @@ class InstallCommand extends Command implements PromptsForMissingInput
                     'stisla' => 'Stisla',
                     'adminlte' => 'AdminLTE',
                     'architectui' => 'ArchitectUI',
+                    'tabler' => 'TablerUI',
                 ],
                 scroll: 6,
             ),
