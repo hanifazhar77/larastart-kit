@@ -31,7 +31,7 @@
 ### 1. Stisla
 Clean, modern admin template built on Bootstrap 4 with rich UI components and SweetAlert integration.
 
-![Stisla Preview](docs/images/stisla-preview.jpg)
+![Stisla Preview](docs/images/stisla-preview.png)
 
 ```sh
 php artisan larastart:install stisla
@@ -42,7 +42,7 @@ php artisan larastart:install stisla
 ### 2. AdminLTE
 Classic, battle-tested admin dashboard built on Bootstrap 4 with FontAwesome, OverlayScrollbars, iCheck, and SweetAlert2.
 
-![AdminLTE Preview](docs/images/adminlte-preview.jpg)
+![AdminLTE Preview](docs/images/adminlte-preview.png)
 
 ```sh
 php artisan larastart:install adminlte
@@ -53,7 +53,7 @@ php artisan larastart:install adminlte
 ### 3. ArchitectUI
 Modern, responsive Bootstrap 5 admin template featuring clean cards, gradient accents, and bundled Vite assets.
 
-![ArchitectUI Preview](docs/images/architectui-preview.jpg)
+![ArchitectUI Preview](docs/images/architectui-preview.webp)
 
 ```sh
 php artisan larastart:install architectui
